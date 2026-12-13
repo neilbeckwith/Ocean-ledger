@@ -4,6 +4,8 @@ A static web app: annual ocean CO₂ uptake, 1959–2024, by basin — explained
 by the four ocean carbon pumps and observed through the GOOS Essential
 Ocean Variables.
 
+**Live site:** [neilbeckwith.github.io/Ocean-ledger](https://neilbeckwith.github.io/Ocean-ledger/)
+
 ## What it shows
 
 - **The active ledger (live counter)** — tonnes of CO₂ taken up since the
