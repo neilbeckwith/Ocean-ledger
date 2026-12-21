@@ -1,0 +1,4 @@
+# Keep the full copyright/AI-use notice in the repository only;
+# the published site carries a single footer sentence.
+exclude:
+  - NOTICE.md
