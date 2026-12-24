@@ -2,3 +2,4 @@
 # the published site carries a single footer sentence.
 exclude:
   - NOTICE.md
+  - scripts
