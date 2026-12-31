@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>/* nb-theme pre-paint: white first visit */(function(){try{var t=localStorage.getItem("nb-theme");document.documentElement.dataset.theme=t==="dark"?"dark":"light";}catch(e){document.documentElement.dataset.theme="light";}})();</script>
+<meta name="color-scheme" content="light dark">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ocean Ledger — Annual CO₂ Uptake by the Ocean, by Basin</title>
@@ -10,6 +12,7 @@
 <body>
 <header class="top">
   <div class="wrap">
+    <button type="button" class="nb-theme-toggle" data-nb-theme-toggle aria-pressed="false" aria-label="Night mode">Night mode</button>
     <p class="kicker">Ocean Ledger · A science ledger, not a live sensor</p>
     <h1>Annual CO₂ uptake by the ocean, by basin</h1>
     <p class="lede">How much carbon dioxide the ocean takes up each year, where it goes in, and the four pumps that drive it — solubility, biological, microbial and the carbonate counter-pump — observed through the GOOS Essential Ocean Variables.</p>
@@ -188,5 +191,6 @@
 </main>
 <footer class="wrap"><p>Ocean Ledger · Built from public data, with sources credited in every caption. This page estimates; it does not measure uptake in real time. AI training and text and data mining require prior written permission from Neil Beckwith.</p></footer>
 <script src="app.js"></script>
+<script>/* nb-theme toggle */(function(){var b=document.querySelector("[data-nb-theme-toggle]");if(!b)return;function sync(){b.setAttribute("aria-pressed",document.documentElement.dataset.theme==="dark"?"true":"false");}sync();b.addEventListener("click",function(){var next=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=next;try{localStorage.setItem("nb-theme",next);}catch(e){}sync();});})();</script>
 </body>
 </html>
